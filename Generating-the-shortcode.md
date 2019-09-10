@@ -1,12 +1,16 @@
-#### Embedding most documents
+### Embedding most documents
 1. First, you'll need to find the public URL of your Google Doc file. Follow [this guide](Sharing-a-Google-Drive-file-and-getting-the-link), then move on to step 2.
 2. Then, your shortcode should look like this:
 
   <pre>[gdoc link="THE LINK YOU COPIED" height="800"]</pre>
     
-You can customize the shortcode by using [some custom parameters mentioned below](#other-shortcode-parameters).
+3. Next, you can either copy and paste the shortcode into the:
+    1. Block Editor - by using the [Shortcode block](Using-the-Shortcode-block-with-the-Block-Editor)
+    2. [Classic Editor](https://wordpress.org/plugins/classic-editor/) - You might need to put the shortcode on its own line.
 
-#### Embedding an audio file
+You can also customize the shortcode by using [some custom parameters mentioned below](#other-shortcode-parameters).
+
+### Embedding an audio file
 Follow the steps above, but change the shortcode to:
 
   <pre>[gdoc link="THE LINK YOU COPIED" type="audio"]</pre>
@@ -15,9 +19,14 @@ Notice the `type` is set to `audio`.
 
 When you embed an audio file, we will use the browser's native HTML5 audio player.
 
-#### Embedding any other file
+### Embedding a form
+1. Login to Google Drive and locate your form.  Open it.
+2. Next, navigate to **View > Live form.**  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
+3. Follow step 2 from the "Embedding most documents" section above.
 
-**Note:** This is only needed in v0.4 and below.
+### Embedding any other file
+
+**Note:** This is only needed in v0.4.
 
 For every other file type (image, PDF, Microsoft Office, etc.), follow the steps above, but change the shortcode to:
 
@@ -27,12 +36,7 @@ Notice the `type` is set to `other`.
 
 When you embed a miscellaneous file, we will use Google's preview embed viewer to display the file.
 
-#### Embedding a form
-1. Login to Google Drive and locate your form.  Open it.
-2. Next, navigate to **View > Live form.**  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
-3. Follow step 2 from the "Embedding most documents" section above.
-
-### Other shortcode parameters
+## Other shortcode parameters
 
 Here are some other custom parameters you can use with the shortcode:
 
