@@ -1,0 +1,47 @@
+#### Embedding most documents
+1. First, you'll need to find the public URL of your Google Doc file. Follow [this guide](Sharing-a-Google-Drive-file-and-getting-the-link), then move on to step 2.
+2. Then, your shortcode should look like this:
+
+  <pre>[gdoc link="THE LINK YOU COPIED" height="800"]</pre>
+    
+You can customize the shortcode by using [some custom parameters mentioned below](#other-shortcode-parameters).
+
+#### Embedding an audio file
+Follow the steps above, but change the shortcode to:
+
+  <pre>[gdoc link="THE LINK YOU COPIED" type="audio"]</pre>
+  
+Notice the `type` is set to `audio`.
+
+When you embed an audio file, we will use the browser's native HTML5 audio player.
+
+#### Embedding any other file
+
+**Note:** This is only needed in v0.4 and below.
+
+For every other file type (image, PDF, Microsoft Office, etc.), follow the steps above, but change the shortcode to:
+
+  <pre>[gdoc link="THE LINK YOU COPIED" type="other"]</pre>
+  
+Notice the `type` is set to `other`.
+
+When you embed a miscellaneous file, we will use Google's preview embed viewer to display the file.
+
+#### Embedding a form
+1. Login to Google Drive and locate your form.  Open it.
+2. Next, navigate to **View > Live form.**  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
+3. Follow step 2 from the "Embedding most documents" section above.
+
+### Other shortcode parameters
+
+Here are some other custom parameters you can use with the shortcode:
+
+* "width" - By default, this tries to use your theme's content width. If this doesn't exist, the width is "100%". Fill in this value to enter a custom width.
+
+* "height" - Enter in a custom height for your Google Doc if desired. Defaults to "300". Avoid percentages.
+
+* "seamless" - This parameter is only applicable to Documents. If you enter "0", this will show the Google Docs header and footer.  Default value is "1", which means that no Google Docs header or footer will be shown.  **Note:** This option only works if your document was [published to the web](https://support.google.com/docs/answer/37579?hl=en) and not link-shared.
+
+* "size" - This parameter is only applicable to Slides.  You can enter in "small", "medium" or "large" to use the presentation preset sizes. Dimensions for these presets are: small (480x299), medium (960x559), large (1440x839). To set a custom width and height, use the "width" and "height" parameters listed above instead.
+
+* "type" - This parameter is only applicable to non-Google Doc types.  If the file you want to embed is an audio file, set the type to `audio`.  Otherwise, set the type to `other` for every other file type (image, PDF, Microsoft Office, etc.) and we will attempt to embed the file using Google's preview embed viewer.
