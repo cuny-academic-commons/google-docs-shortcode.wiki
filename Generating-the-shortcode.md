@@ -21,7 +21,7 @@ When you embed an audio file, we will use the browser's native HTML5 audio playe
 
 ### Embedding a form
 1. Login to Google Drive and locate your form.  Open it.
-2. Next, navigate to **View > Live form.**  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
+2. Next, navigate to the form's **Preview** button  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
 3. Follow step 2 from the "Embedding most documents" section above.
 
 ### Embedding any other file
