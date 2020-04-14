@@ -3,6 +3,8 @@ We're going to outline two ways to get the shareable link:
 1. Desktop
 2. Mobile apps
 
+**Note:** If you want the link for a form, [read this section](#forms) instead.
+
 ## Desktop
 
 1. Let's start by [logging in to your Google Drive](https://drive.google.com). Next, find the item you want to embed.<br><br>
@@ -27,4 +29,15 @@ We're going to outline two ways to get the shareable link:
 
     ![img_0004](https://user-images.githubusercontent.com/480667/48865000-31bdbf00-ed9c-11e8-91d5-dcf4848cbf4a.jpg)
     
-4. That link requires **/edit?usp=sharing** to be manually appended to the end of the URL in order for the shortcode to display the content correctly. 
+4. That link requires **/edit?usp=sharing** to be manually appended to the end of the URL in order for the shortcode to display the content correctly.
+
+## Forms
+
+To get the link for your form, see the following GIF:
+
+![GIF to get a form's URL](https://user-images.githubusercontent.com/505921/79187936-33fb4000-7e0d-11ea-9617-21eb541a3989.gif)
+
+To summarize:
+1. Navigate to your Google Form
+2. Click on the **Send** button, followed by the **Send via link** icon.
+3. Lastly, click on the **Copy** button to copy the link.
