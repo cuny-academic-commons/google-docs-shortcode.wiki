@@ -20,9 +20,14 @@ Notice the `type` is set to `audio`.
 When you embed an audio file, we will use the browser's native HTML5 audio player.
 
 ### Embedding a form
-1. Login to Google Drive and locate your form.  Open it.
-2. Next, navigate to the form's **Preview** button  This should take you to the public version of the form.  Copy the URL from your browser's address bar.
-3. Follow step 2 from the "Embedding most documents" section above.
+1. Navigate to your Google Form
+2. Click on the **Send** button, followed by the **Send via link** icon.
+3. Next, click on the **Copy** button to copy the link.
+
+You can also view this GIF:<br><br>
+![GIF to get a form's URL](https://user-images.githubusercontent.com/505921/79187936-33fb4000-7e0d-11ea-9617-21eb541a3989.gif)
+
+Lastly, follow step 2 from the "Embedding most documents" section above.
 
 ### Embedding any other file
 
