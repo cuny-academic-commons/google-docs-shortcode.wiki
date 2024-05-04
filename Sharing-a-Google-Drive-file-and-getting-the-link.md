@@ -10,8 +10,8 @@ We're going to outline two ways to get the shareable link:
 1. Let's start by [logging in to your Google Drive](https://drive.google.com). Next, find the item you want to embed.<br><br>
 2. Now, right-click on the file and click on **Share**:<br>
     ![Right-click and Share](https://cloud.githubusercontent.com/assets/505921/10205871/9af2fab0-6778-11e5-937e-eab1d30fc2c1.png)<br><br>
-3. You should now be on the **Share* window. Under "General Access", select "Anyone with the link".<br><br>
-4. Next, click on the "Copy link" button:<br>
+3. You should now be on the **Share** window. Under "General Access", select **Anyone with the link**.<br><br>
+4. Next, click on the **Copy link** button:<br>
     ![Google Drive Copy Link](https://github.com/cuny-academic-commons/google-docs-shortcode/assets/505921/ea5d86b1-7809-440f-a38c-dff85f05d5a4)
 
 ## Mobile apps
